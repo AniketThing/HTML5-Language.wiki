@@ -6,4 +6,4 @@
 
 > `<code> + <practice> + <patience> = <progress>`
 
-© 2026 **[Aniket Kale](https://github.com/your-username)** • HTML5 Learning Wiki
+© 2026 **[www.linkedin.com/in/aniket-kale-841b97285](http://www.linkedin.com/in/aniket-kale-841b97285)** • HTML5 Learning Wiki
